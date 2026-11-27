@@ -1,0 +1,12 @@
+LogMemoryManagerStateToFile();
+procedure TForm1.KOLFormDestroy(Sender: PObj);
+begin
+  msgok('Test')
+end;
+procedure TForm1.KOLFormClose(Sender: PObj; var Accept: Boolean);
+begin
+
+end;
+      Result.Form.OnClose := Result.KOLFormClose;
+      Result.Form.OnShow := Result.KOLFormShow;
+      Result.Form.OnDestroy := Result.KOLFormDestroy;

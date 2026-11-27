@@ -1,0 +1,10 @@
+ {.$define FullDebugMode}
+  {.$define EnableMemoryLeakReporting}
+
+{$DEFINE KOL_MCK}
+ {$IFEND KOL_MCK}
+
+{$DEFINE FullDebugMode}
+{$DEFINE EnableMemoryLeakReporting}
+{$IFEND  FullDebugMode}
+{$IFEND EnableMemoryLeakReporting}

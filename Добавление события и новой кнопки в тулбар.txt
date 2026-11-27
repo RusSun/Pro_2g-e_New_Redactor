@@ -1,0 +1,5 @@
+{$R LangTB.res}
+ ToolbarUnder.TBAddBitmap( LoadMappedBitmapEx( ToolbarUnder , hInstance, 'GLOBAL_LANG', [ clFuchsia, Color2RGB( clBtnFace ) ] ) );
+ ToolbarUnder.TBBtnImgWidth := 16;
+ ToolbarSetTooltips(  ToolbarUnder, ToolbarUnder.TBIndex2Item( 1 ),
+[ 'Кнопка "Смена языка"']);

@@ -1,0 +1,37 @@
+ // var
+ // HintWND: HWND;
+ // TI: TToolInfo;
+ //Tips: array[0..0] of PChar = ('”ровень вложенности папок с картинками'
+ //+#13+' 1 - уровень, 2 - уровн€'); // ,'ЁдитЅох1'
+
+//procedure mousemove(Dummy:pointer;Sender: PControl; var Mouse: TMouseEventData );
+//begin
+//with TI do
+// begin
+//   cbSize:=sizeof(TI);
+//   uFlags:=TTF_SUBCLASS;
+//   //if Assigned( Form2 ) then hWnd2:=Sender.GetWindowHandle else
+//   hWnd:=Sender.GetWindowHandle;
+//   uID:=0;
+//   Rect.Left:=Sender.ClientRect.Left;
+//   Rect.Top:=Sender.ClientRect.Top;
+//   Rect.Right:=Sender.ClientRect.Right;
+//   Rect.Bottom:=Sender.ClientRect.Bottom;
+//   hInst:=HInstance;
+//   lpszText:=Tips[Sender.Tag];
+//   //form.StatusText[0]:=Tips[Sender.Tag];
+// end;
+// if Assigned(Form1_EditQst ) then SendMessage(HintWnd,TTM_ADDTOOL,0,DWORD(@TI)) //else
+////SendMessage(HintWnd,TTM_ADDTOOL,0,DWORD(@TI));
+//end;
+//procedure Destr(Dummy:pointer;Sender:PControl);
+//begin
+//DestroyWindow(HintWnd);
+////Form.Show;
+//end;
+
+//Info_PicState_Label.Tag:=0;
+//Info_PicState_Label.OnMouseMove:=TonMouse(MakeMethod(nil,@mousemove));
+
+HintWnd:=CreateWindowEx(0,TOOLTIPS_CLASS,nil,0,CW_USEDEFAULT,CW_USEDEFAULT,CW_USEDEFAULT,CW_USEDEFAULT,Form1_EditQst.GetWindowHandle,0,HInstance,nil);
+Form1_EditQst.OnDestroy:=TonEvent(MakeMethod(nil,@Destr));
