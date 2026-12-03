@@ -72,3 +72,8 @@ They contain only texts with information about the question numbers. +
 #Installation: Just copy the folder to the hard drive. Launch the application, and you can create new tests.
 
 That’s all I can remember at the moment.
+
+What is the project useful for?
+"Everyone decides for themselves." - Everyone finds meaning on their own.
+
+Briefly# New editor: You can freely create and edit tests.
