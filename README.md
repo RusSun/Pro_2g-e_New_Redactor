@@ -69,6 +69,14 @@ The “Control Options” window:
 The ability to add an image via a link (The images themselves are located in a folder next to the tester, so as not to overload the tests themselves)
 They contain only texts with information about the question numbers. +
 
+#help
+You can get help via email at famrus@mail.ru. 
+My help - depends on what we’re talking about — it’s up to me to decide.
+I’ll do my best to help you. (within the scope of this topic)
+
+#Who supports the project? 
+I do it on my own from time to time. But not constantly.
+
 #Installation: Just copy the folder to the hard drive. Launch the application, and you can create new tests.
 
 That’s all I can remember at the moment.
